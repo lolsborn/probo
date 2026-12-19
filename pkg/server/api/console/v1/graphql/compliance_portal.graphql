@@ -431,6 +431,7 @@ type CompliancePortalCapabilities
         model: "go.probo.inc/probo/pkg/coredata.CompliancePortalCapabilities"
     ) {
     rightsRequests: Boolean!
+    controls: Boolean!
 }
 
 enum CompliancePortalNeutralPalette
@@ -1046,6 +1047,7 @@ input DeleteCompliancePortalInput {
 
 input CompliancePortalCapabilitiesInput {
     rightsRequests: Boolean
+    controls: Boolean
 }
 
 input CompliancePortalThemeInput {
